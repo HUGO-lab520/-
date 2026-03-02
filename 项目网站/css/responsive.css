@@ -1,0 +1,32 @@
+@media (max-width: 768px) {
+    .hero {
+        padding: 2rem 0;
+    }
+    
+    .hero h2 {
+        font-size: 1.8rem;
+    }
+    
+    .hero p {
+        font-size: 1rem;
+    }
+    
+    .page-content {
+        padding: 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .logo h1 {
+        font-size: 1.2rem;
+    }
+    
+    .feature-card {
+        padding: 1rem;
+    }
+    
+    .footer-links a {
+        display: block;
+        margin: 5px 0;
+    }
+}
